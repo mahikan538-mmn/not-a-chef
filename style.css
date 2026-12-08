@@ -330,3 +330,20 @@ blockquote.pull {
   html { scroll-behavior: auto; }
   .gallery img { transition: none; }
 }
+
+/* ---------- 17. Full-width group photo (Unbox Jalso page) ---------- */
+.group-photo img {
+  width: 100%;
+  border-radius: var(--radius);
+  border: 6px solid var(--white);
+  box-shadow: 0 0 0 1.5px var(--brass);
+}
+.group-photo figcaption {
+  text-align: center;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--kokum);
+  margin-top: 1rem;
+}
+
